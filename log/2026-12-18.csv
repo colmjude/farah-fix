@@ -1,0 +1,7 @@
+date,product_id,type,attr,from,to
+2026-12-18,1446,change,rrp,60.00,36
+2026-12-18,1446,change,farah_published_date,2026-11-09,2026-12-17
+2026-12-18,1446,new-price,price,60.00,36.00
+2026-12-18,458,new-price,price,60.00,36.00
+2026-12-18,402,new-price,price,60.00,36.00
+2026-12-18,79,new-price,price,42.00,36.00
